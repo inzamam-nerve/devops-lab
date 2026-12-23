@@ -1,0 +1,15 @@
+Which environment? (staging/production)
+Are you sure? (yes/no)
+Deployed shop to staging
+Which environment? (staging/production)
+Are you sure? (yes/no)
+Deployed shop to staging
+Which environment? (staging/production)
+Are you sure? (yes/no)
+Deployed shop to staging
+Which environment? (staging/production)
+Are you sure? (yes/no)
+Deployment cancelled
+Which environment? (staging/production)
+Are you sure? (yes/no)
+Deployed shop to staging

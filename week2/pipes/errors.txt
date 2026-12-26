@@ -1,0 +1,6 @@
+Payment failed
+Disk is full
+Payment failed
+Database timeout
+Payment failed
+Disk is full

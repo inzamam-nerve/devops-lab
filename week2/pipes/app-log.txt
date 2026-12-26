@@ -1,0 +1,6 @@
+10:01 INFO Server started
+10:02 INFO User logged in
+10:03 ERROR Cannot connect to database
+10:04 INFO User logged in
+10:05 ERROR Payment failed
+10:06 error Disk is full

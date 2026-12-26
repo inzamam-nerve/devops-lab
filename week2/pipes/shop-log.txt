@@ -1,0 +1,7 @@
+10:01 ERROR Payment failed
+10:02 INFO User logged in
+10:03 ERROR Disk is full
+10:04 error Payment failed
+10:05 ERROR Payment failed
+10:06 INFO User logged in
+10:07 ERROR Disk is full

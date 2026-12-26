@@ -1,0 +1,17 @@
+Total requests: 2000 access-log.txt
+Total requests failed with status code 500: 82
+Pages which are failing with the times and the order is biggest first
+     66 /checkout
+     16 /cart
+Minute when the failure started: 14:00
+Address which sent the most requests:     500 203.0.113.50
+Page which has the requests slower than 2000 ms:     100 /products
+You missed file
+Total requests: 2000 access-log.txt
+Total requests failed with status code 500: 82
+Pages which are failing with the times and the order is biggest first
+     66 /checkout
+     16 /cart
+Minute when the failure started: 14:00
+Address which sent the most requests:     500 203.0.113.50
+Page which has the requests slower than 2000 ms:     100 /products
